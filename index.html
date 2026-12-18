@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Telegram Web</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <div class="app">
+
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <button class="menu-btn"><i class="fa-solid fa-bars"></i></button>
+                <div class="search-box">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" id="searchInput" placeholder="Поиск">
+                </div>
+            </div>
+
+            <div class="tabs">
+                <button class="tab active">Все чаты</button>
+                <button class="tab">Личные</button>
+                <button class="tab">Группы</button>
+            </div>
+
+            <div class="chat-list" id="chatList"></div>
+
+            <button class="compose-btn">
+                <i class="fa-solid fa-pen"></i>
+            </button>
+        </aside>
+
+        <main class="chat-area">
+
+            <div class="empty-state" id="emptyState">
+                <div class="empty-icon">
+                    <i class="fa-brands fa-telegram"></i>
+                </div>
+                <p>Выберите чат, чтобы начать общение</p>
+            </div>
+
+            <section class="conversation" id="conversation">
+
+                <header class="chat-header">
+                    <button class="back-btn" id="backBtn">
+                        <i class="fa-solid fa-arrow-left"></i>
+                    </button>
+
+                    <div class="header-avatar" id="headerAvatar"></div>
+
+                    <div class="header-info">
+                        <h3 id="headerName"></h3>
+                        <span id="headerStatus"></span>
+                    </div>
+
+                    <div class="header-actions">
+                        <button><i class="fa-solid fa-magnifying-glass"></i></button>
+                        <button><i class="fa-solid fa-phone"></i></button>
+                        <button><i class="fa-solid fa-ellipsis-vertical"></i></button>
+                    </div>
+                </header>
+
+                <div class="messages" id="messages"></div>
+
+                <form class="message-form" id="messageForm">
+                    <button type="button" class="attach-btn">
+                        <i class="fa-solid fa-paperclip"></i>
+                    </button>
+
+                    <input
+                        type="text"
+                        id="messageInput"
+                        placeholder="Сообщение..."
+                        autocomplete="off"
+                    >
+
+                    <button type="button" class="emoji-btn">
+                        <i class="fa-regular fa-face-smile"></i>
+                    </button>
+
+                    <button type="submit" class="send-btn">
+                        <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+                </form>
+
+            </section>
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
